@@ -1,0 +1,36 @@
+﻿Welcome to Sh.M Control / به Sh.M Control خوش آمدید
+====================================================
+
+Sh.M Control is a Windows system, gaming and network utility by
+Shayan Monavari (Sh.M), built with Python and PySide6 — system and
+hardware monitoring, connectivity and DNS tools, gaming and launcher
+support, alerts and activity logging, with local data and settings.
+
+Sh.M Control ابزار ویندوزی مدیریت سیستم، بازی و شبکه، ساخته
+شایان منوری (Sh.M) با Python و PySide6 است — پایش سیستم و منابع
+سخت‌افزاری، ابزارهای اتصال و DNS، بخش بازی و لانچرها، هشدارها و
+ثبت رویدادها، با ذخیره محلی داده و تنظیمات.
+
+Websites / وب‌سایت‌ها
+---------------------
+- Shayan Monavari / سایت شخصی:    https://shayanmonavari.ir
+- Sh.M products / محصولات Sh.M:   https://shm.shayanmonavari.ir
+- Sh.M account / حساب Sh.M:       https://login.shayanmonavari.ir
+- Source & releases / سورس:       https://github.com/Shayanmonavari1388/Sh.M-control
+
+What this installer does / این نصب‌کننده چه می‌کند
+-------------------------------------------------
+- Installs the desktop app for your user account (no admin rights needed
+  to install; some system/network features ask for administrator rights
+  when the app runs).
+- Creates Start-menu shortcuts, and a desktop shortcut if you choose it.
+- Your data and settings are stored locally and are kept when you uninstall.
+
+- برنامه دسکتاپ را برای حساب کاربری شما نصب می‌کند (برای نصب نیازی به
+  ادمین نیست؛ برخی قابلیت‌های سیستمی و شبکه‌ای هنگام اجرا دسترسی مدیر
+  می‌خواهند).
+- میان‌بر منوی استارت می‌سازد و در صورت انتخاب شما میان‌بر دسکتاپ هم اضافه می‌کند.
+- داده‌ها و تنظیمات شما به‌صورت محلی ذخیره می‌شود و هنگام حذف برنامه پاک نمی‌شود.
+
+At the end of setup you can launch the app and open the Sh.M website.
+در پایان نصب می‌توانید برنامه را اجرا و وب‌سایت Sh.M را باز کنید.

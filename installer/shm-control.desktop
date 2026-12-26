@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Sh.M Control
+GenericName=System, Gaming and Network Utility
+Comment=Windows system, gaming and network utility (Linux build: monitoring and network tools; Windows-only features stay unavailable)
+Comment[fa]=ابزار مدیریت سیستم، بازی و شبکه
+Exec=shm-control
+Icon=shm-control
+Terminal=false
+Categories=Utility;System;Network;
+Keywords=system;gaming;network;dns;monitor;سیستم;شبکه;بازی;
+StartupWMClass=ShM.Control

@@ -16,7 +16,7 @@ from shmcontrol.security.crypto import seal_text, open_text
 
 
 APP_NAME = "Sh.M Control"
-APP_VERSION = "1.1.0"
+APP_VERSION = "1.2.0"
 ORG_NAME = "Sh.M"
 
 

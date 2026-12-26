@@ -8,9 +8,17 @@ import sys
 import traceback
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+
+# Headless smoke/version flags: exit before admin elevation and before
+# importing PySide6, so installers and CI can verify a build anywhere.
+if any(arg in ("--version", "-V", "--smoke") for arg in sys.argv[1:]):
+    from shmcontrol import __app_name__, __version__
+
+    print(f"{__app_name__} {__version__}")
+    raise SystemExit(0)
 
 
 def _early_log(msg: str) -> None:

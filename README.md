@@ -10,7 +10,7 @@
 
 | Latest release | Platform | Stack | License |
 | --- | --- | --- | --- |
-| v1.1.0 | Windows | Python 3.12+ · PySide6 | MIT |
+| v1.2.0 | Windows | Python 3.12+ · PySide6 | MIT |
 
 </div>
 
@@ -57,7 +57,9 @@
 
 | Option | Link |
 | --- | --- |
-| Ready-to-use Windows build (recommended) | [Latest release v1.1.0](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
+| Ready-to-use Windows build (recommended) | [Latest release v1.2.0](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) — `ShM-Control-Setup.exe` |
+| Linux x86_64 (all distros) | `ShM-Control-x86_64.AppImage` (preferred) or `ShM-Control-linux-x86_64.tar.gz` on the same release |
+| macOS (unsigned) | `ShM-Control-macos.zip` on the same release — first launch: right-click → Open → Open |
 | All versions | [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases) |
 | Source ZIP | [main.zip](https://github.com/Shayanmonavari1388/Sh.M-control/archive/refs/heads/main.zip) |
 
@@ -67,7 +69,7 @@
 
 | گزینه | لینک |
 | --- | --- |
-| نسخه آماده ویندوز (پیشنهادی) | [آخرین Release نسخه v1.1.0](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
+| نسخه آماده ویندوز (پیشنهادی) | [آخرین Release نسخه v1.2.0](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
 | همه نسخه‌ها | [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases) |
 | ZIP کد منبع | [main.zip](https://github.com/Shayanmonavari1388/Sh.M-control/archive/refs/heads/main.zip) |
 
@@ -158,14 +160,14 @@ Data stays on your machine. Only use network features on connections and systems
 
 ## Limitations
 
-- Windows-only: system, gaming, and network features use Windows facilities and are not ported to Linux or macOS.
+- Windows-first: system, gaming, and network features use Windows facilities; Linux/macOS builds are provided, but Windows-only features stay unavailable there.
 - Some actions need administrator rights; without them those features stay unavailable instead of failing silently.
 
 <div dir="rtl" align="right">
 
 ## محدودیت‌ها
 
-- فقط ویندوز: قابلیت‌های سیستم، بازی و شبکه از امکانات ویندوز استفاده می‌کنند و برای لینوکس یا macOS منتقل نشده‌اند.
+- ویندوز در اولویت است: قابلیت‌های سیستم، بازی و شبکه از امکانات ویندوز استفاده می‌کنند؛ نسخه لینوکس و macOS هم ارائه می‌شود، اما قابلیت‌های مخصوص ویندوز آنجا در دسترس نیستند.
 - بعضی عمل‌ها دسترسی مدیر می‌خواهند؛ بدون آن، همان قابلیت‌ها در دسترس نیستند.
 
 </div>

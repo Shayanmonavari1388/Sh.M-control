@@ -12,3 +12,9 @@ run_log.txt
 .vscode/
 *.exe
 Thumbs.db
+
+!installer/control.spec
+.venv-linux/
+.venv-macos/
+.cache/
+installer/control.icns

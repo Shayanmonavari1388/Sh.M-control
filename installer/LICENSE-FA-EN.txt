@@ -1,0 +1,74 @@
+﻿Sh.M Control — License Agreement / توافق‌نامه مجوز
+====================================================
+
+Publisher / ناشر: Shayan Monavari (Sh.M)
+Personal site / سایت شخصی: https://shayanmonavari.ir
+Products / محصولات: https://shm.shayanmonavari.ir
+Source / سورس: https://github.com/Shayanmonavari1388/Sh.M-control
+
+Please read this agreement carefully. By selecting "I accept the
+agreement" and continuing the installation, you agree to the terms below.
+If you do not agree, select "I do not accept" and cancel the installation.
+
+لطفاً این توافق‌نامه را با دقت بخوانید. با انتخاب «توافق‌نامه را می‌پذیرم»
+و ادامه نصب، شرایط زیر را قبول می‌کنید. اگر موافق نیستید، گزینه نپذیرفتن
+را انتخاب و نصب را لغو کنید.
+
+--------------------------------------------------------------------
+ENGLISH — MIT License + Sh.M terms
+--------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Shayan Monavari (Sh.M) — https://shayanmonavari.ir
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Additional Sh.M terms (they do not limit the MIT rights above):
+1. The names "Sh.M", "Sh.M Control" and the product icon identify the
+   original product by Shayan Monavari. Modified or redistributed versions
+   must not present themselves as the official Sh.M release.
+2. Your data and settings stay on your own device. You are responsible
+   for backing up your data.
+3. Only use the network, DNS and system features on connections and
+   systems you own or are authorized to manage. Some features need
+   administrator rights.
+
+--------------------------------------------------------------------
+فارسی — مجوز MIT و شرایط Sh.M
+--------------------------------------------------------------------
+
+حق نشر © ۲۰۲۶ شایان منوری (Sh.M) — https://shayanmonavari.ir
+
+این نرم‌افزار تحت مجوز MIT منتشر شده است: استفاده، کپی، تغییر، انتشار و
+فروش آن آزاد و رایگان است، به شرط آن‌که متن حق نشر و این مجوز در همه
+نسخه‌ها حفظ شود.
+
+نرم‌افزار «همان‌گونه که هست» و بدون هیچ ضمانتی ارائه می‌شود؛ نویسنده در
+قبال هیچ خسارت یا مسئولیتی ناشی از استفاده از نرم‌افزار پاسخ‌گو نیست.
+
+شرایط تکمیلی Sh.M (حقوق مجوز MIT بالا را محدود نمی‌کند):
+۱. نام‌های «Sh.M» و «Sh.M Control» و آیکون محصول، نشان‌دهنده محصول اصلی
+   شایان منوری هستند. نسخه‌های تغییر‌یافته یا بازنشرشده نباید خود را نسخه
+   رسمی Sh.M معرفی کنند.
+۲. داده‌ها و تنظیمات شما روی دستگاه خودتان می‌ماند و مسئولیت پشتیبان‌گیری
+   از آن با شماست.
+۳. قابلیت‌های شبکه، DNS و سیستم را فقط روی اتصال‌ها و سامانه‌هایی به کار
+   ببرید که مالکشان هستید یا اجازه مدیریتشان را دارید. برخی قابلیت‌ها به
+   دسترسی مدیر نیاز دارند.
