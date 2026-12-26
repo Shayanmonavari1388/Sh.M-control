@@ -1,5 +1,6 @@
 # Sh.M Control
 
+
 ابزار ویندوزی مدیریت سیستم، بازی و شبکه؛ ساخته‌شده با Python و PySide6 توسط **شایان منوری (Shayan Monavari)** از **Sh.M Labs**.
 
 A Windows system, gaming, and network utility built with Python and PySide6 by **Shayan Monavari** at **Sh.M Labs**.
