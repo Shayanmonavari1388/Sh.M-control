@@ -1,41 +1,86 @@
+<div align="center">
+
 # Sh.M Control
 
+**A Windows system, gaming, and network utility.**
 
-ابزار ویندوزی مدیریت سیستم، بازی و شبکه؛ ساخته‌شده با Python و PySide6 توسط **شایان منوری (Shayan Monavari)** از **Sh.M Labs**.
+[Download for Windows](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) · [All releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases) · [Website](https://shayanmonavari.ir)
 
-A Windows system, gaming, and network utility built with Python and PySide6 by **Shayan Monavari** at **Sh.M Labs**.
+| Latest release | Platform | Stack | License |
+| --- | --- | --- | --- |
+| v1.1.0 | Windows | Python 3.12+ · PySide6 | MIT |
 
-- Website: https://shayanmonavari.ir
-- Latest release: https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest
-- Download source ZIP: https://github.com/Shayanmonavari1388/Sh.M-control/archive/refs/heads/main.zip
+</div>
 
-## قابلیت‌ها / Features
+<div dir="rtl" align="right">
+
+**Sh.M Control** ابزار ویندوزی مدیریت سیستم، بازی و شبکه است؛ ساخته‌شده با Python و PySide6 توسط **شایان منوری (Shayan Monavari)** از **Sh.M Labs**. وضعیت سیستم و منابع سخت‌افزاری، اتصال و DNS، بخش‌های مخصوص بازی و لانچرها و هشدارها و رویدادها را در یک رابط دسکتاپ کنار هم می‌گذارد و داده و تنظیمات را محلی نگه می‌دارد.
+
+</div>
+
+## Contents
+
+- [Features](#features) · [قابلیت‌ها](#قابلیت‌ها)
+- [Download](#download) · [دانلود](#دانلود)
+- [Install and run](#install-and-run) · [نصب و اجرا](#نصب-و-اجرا)
+- [Configuration](#configuration) · [تنظیمات](#تنظیمات)
+- [Troubleshooting](#troubleshooting) · [عیب‌یابی](#عیب‌یابی)
+- [Security and privacy](#security-and-privacy) · [امنیت و حریم خصوصی](#امنیت-و-حریم-خصوصی)
+- [Limitations](#limitations) · [محدودیت‌ها](#محدودیت‌ها)
+- [Documentation](#documentation) · [مستندات](#مستندات)
+
+## Features
+
+- System and hardware resource monitoring
+- Network, connectivity, and DNS tools
+- Gaming section with launcher support
+- Alerts and activity logging
+- Local data and settings storage — nothing needs an account
+- PySide6 desktop interface
+
+<div dir="rtl" align="right">
+
+## قابلیت‌ها
 
 - پایش وضعیت سیستم و منابع سخت‌افزاری
 - ابزارهای شبکه، اتصال و DNS
-- بخش‌های مخصوص بازی و لانچرها
+- بخش مخصوص بازی و پشتیبانی از لانچرها
 - هشدارها و ثبت رویدادها
-- ذخیره داده و تنظیمات به‌صورت محلی
+- ذخیره محلی داده و تنظیمات، بدون نیاز به حساب کاربری
 - رابط کاربری دسکتاپ با PySide6
 
-- System and hardware monitoring
-- Network, connectivity, and DNS tools
-- Gaming tools and launcher support
-- Alerts and activity logging
-- Local data and settings storage
-- PySide6 desktop interface
+</div>
 
-## دانلود / Download
+## Download
 
-نسخه آماده را از Releases دانلود کنید:
+| Option | Link |
+| --- | --- |
+| Ready-to-use Windows build (recommended) | [Latest release v1.1.0](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
+| All versions | [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases) |
+| Source ZIP | [main.zip](https://github.com/Shayanmonavari1388/Sh.M-control/archive/refs/heads/main.zip) |
 
-Download the ready-to-use build from Releases:
+<div dir="rtl" align="right">
 
-**https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest**
+## دانلود
 
-## نصب و اجرا از کد منبع / Install and run from source
+| گزینه | لینک |
+| --- | --- |
+| نسخه آماده ویندوز (پیشنهادی) | [آخرین Release نسخه v1.1.0](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
+| همه نسخه‌ها | [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases) |
+| ZIP کد منبع | [main.zip](https://github.com/Shayanmonavari1388/Sh.M-control/archive/refs/heads/main.zip) |
 
-پیش‌نیاز: Windows و Python نسخه 3.12 یا بالاتر.
+</div>
+
+## Install and run
+
+### Windows — ready build
+
+1. Download the Setup file from [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest).
+2. Run it and launch **Sh.M Control**.
+
+### Windows — from source
+
+Requirements: Windows and Python 3.12 or newer, with **Add python.exe to PATH** enabled.
 
 ```powershell
 git clone https://github.com/Shayanmonavari1388/Sh.M-control.git
@@ -46,14 +91,89 @@ python -m pip install -r requirements.txt
 python main.py
 ```
 
-برخی قابلیت‌های سیستمی و شبکه‌ای ممکن است به اجرای برنامه با دسترسی مدیر (Run as administrator) نیاز داشته باشند.
+Some system and network features may require running the app as administrator (**Run as administrator**).
 
-Some system and network features may require running the app as administrator.
+<div dir="rtl" align="right">
 
-## نویسنده / Author
+## نصب و اجرا
 
-Shayan Monavari — Sh.M Labs — https://shayanmonavari.ir
+### ویندوز — نسخه آماده
 
-## مجوز / License
+۱. فایل Setup را از [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) دانلود کنید.
+۲. آن را اجرا و **Sh.M Control** را باز کنید.
+
+### ویندوز — از کد منبع
+
+پیش‌نیاز: ویندوز و Python نسخه 3.12 یا بالاتر با گزینه **Add python.exe to PATH**. دستورهای بخش Windows بالا را اجرا کنید. برخی قابلیت‌های سیستمی و شبکه‌ای ممکن است به اجرای برنامه با دسترسی مدیر نیاز داشته باشند.
+
+</div>
+
+## Configuration
+
+Settings and activity data are stored locally by the app (`data/` in a source checkout). There is no account and no cloud sync; back up that folder if you want to keep your settings.
+
+<div dir="rtl" align="right">
+
+## تنظیمات
+
+تنظیمات و داده رویدادها به‌صورت محلی ذخیره می‌شوند (در نسخه کد منبع، پوشه `data/`). حساب کاربری و همگام‌سازی ابری وجود ندارد؛ برای نگه‌داشتن تنظیمات از همان پوشه پشتیبان بگیرید.
+
+</div>
+
+## Troubleshooting
+
+| Problem | Fix |
+| --- | --- |
+| A system/network action does nothing | Restart the app with **Run as administrator** |
+| `python` not found | Reinstall Python with **Add python.exe to PATH** and reopen PowerShell |
+| Dependency install fails | Activate `.venv`, upgrade pip, and rerun `python -m pip install -r requirements.txt` |
+| DNS or connectivity results look stale | Re-run the check after reconnecting; Windows may cache resolver state |
+
+<div dir="rtl" align="right">
+
+## عیب‌یابی
+
+| مشکل | راه‌حل |
+| --- | --- |
+| انجام‌نشدن یک عمل سیستمی یا شبکه‌ای | برنامه را با **Run as administrator** دوباره اجرا کنید |
+| پیدا نشدن `python` | Python را با گزینه **Add python.exe to PATH** نصب و PowerShell را دوباره باز کنید |
+| خطای نصب وابستگی‌ها | محیط مجازی را فعال، pip را به‌روز و نصب را تکرار کنید |
+| قدیمی‌بودن نتیجه DNS یا اتصال | بعد از اتصال دوباره، بررسی را تکرار کنید؛ ویندوز ممکن است وضعیت resolver را نگه داشته باشد |
+
+</div>
+
+## Security and privacy
+
+Data stays on your machine. Only use network features on connections and systems you own or are authorized to manage. See [`SECURITY.md`](SECURITY.md) for reporting vulnerabilities.
+
+<div dir="rtl" align="right">
+
+## امنیت و حریم خصوصی
+
+داده‌ها روی دستگاه خودتان می‌مانند. قابلیت‌های شبکه‌ای را فقط روی اتصال‌ها و سامانه‌هایی به کار ببرید که مالکشان هستید یا اجازه مدیریتشان را دارید. برای گزارش آسیب‌پذیری [`SECURITY.md`](SECURITY.md) را ببینید.
+
+</div>
+
+## Limitations
+
+- Windows-only: system, gaming, and network features use Windows facilities and are not ported to Linux or macOS.
+- Some actions need administrator rights; without them those features stay unavailable instead of failing silently.
+
+<div dir="rtl" align="right">
+
+## محدودیت‌ها
+
+- فقط ویندوز: قابلیت‌های سیستم، بازی و شبکه از امکانات ویندوز استفاده می‌کنند و برای لینوکس یا macOS منتقل نشده‌اند.
+- بعضی عمل‌ها دسترسی مدیر می‌خواهند؛ بدون آن، همان قابلیت‌ها در دسترس نیستند.
+
+</div>
+
+## Documentation
+
+- [CHANGELOG.md](CHANGELOG.md) · [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [LICENSE](LICENSE)
+- CI: [Actions](https://github.com/Shayanmonavari1388/Sh.M-control/actions)
+- Author: **Shayan Monavari — Sh.M Labs** · [shayanmonavari.ir](https://shayanmonavari.ir)
+
+## License
 
 MIT — see [`LICENSE`](LICENSE).
