@@ -2,6 +2,8 @@
 
 # Sh.M Control
 
+<img src="resources/icons/app_icon_256.png" alt="Sh.M Control icon" width="140">
+
 **A Windows system, gaming, and network utility.**
 
 [Download for Windows](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) · [All releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases) · [Website](https://shayanmonavari.ir)
