@@ -1,0 +1,192 @@
+# Sh.M Control — build Windows Setup.exe, Linux AppImage/tar.gz and the
+# macOS .app zip on GitHub runners and publish them as a GitHub Release.
+#
+# How to use:
+#   - Push a version tag (for example v1.2.0) to build AND publish a release.
+#   - Or run it manually from the Actions tab to only build and download
+#     the Setup.exe as a workflow artifact (no release is published).
+#
+# Place this file at: .github/workflows/build-windows.yml
+
+name: Build Release (Windows + Linux + macOS)
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run the test suite
+        shell: pwsh
+        run: |
+          py -3 -m unittest discover -s tests -v
+
+      - name: Build ShMControl.exe with PyInstaller
+        shell: pwsh
+        run: |
+          py -3 -m pip install --upgrade pip --no-cache-dir pyinstaller PySide6-Essentials psutil nvidia-ml-py httpx python-telegram-bot python-dotenv pydantic
+          py -3 -m PyInstaller installer\control.spec
+          if (-not (Test-Path "dist\ShMControl.exe")) { throw "dist\ShMControl.exe was not produced" }
+
+      - name: Smoke-test ShMControl.exe (GUI build, no console)
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath "dist\ShMControl.exe" -ArgumentList "--version" -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "ShMControl.exe --version exited $($p.ExitCode)" }
+
+      - name: Build ShM-Control-Setup.exe with Inno Setup
+        shell: pwsh
+        run: |
+          $iscc = "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) {
+            choco install innosetup --no-progress -y
+          }
+          & $iscc installer\control.iss
+          if (-not (Test-Path "dist\ShM-Control-Setup.exe")) { throw "dist\ShM-Control-Setup.exe was not produced" }
+
+      - name: Upload Setup.exe as a workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ShM-Control-Setup
+          path: dist/ShM-Control-Setup.exe
+          if-no-files-found: error
+
+      - name: Publish the GitHub Release (tag builds only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $tag = "${{ github.ref_name }}"
+          gh release view $tag *> $null
+          if ($LASTEXITCODE -eq 0) {
+            gh release upload $tag "dist/ShM-Control-Setup.exe" --clobber
+          } else {
+            gh release create $tag "dist/ShM-Control-Setup.exe" `
+              --title "Sh.M Control $tag" `
+              --notes-file ".github/release-notes.md"
+          }
+
+  build-linux:
+    # Oldest supported base (glibc 2.35): the AppImage/tar.gz then also
+    # run on newer distros. Building on 24.04 would break Debian 12,
+    # Ubuntu 22.04, Mint 21 and other older-but-common systems.
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Qt runtime libraries (needed to bundle the GUI)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y python3-venv libegl1 libgl1 libxkbcommon0 libdbus-1-3 libfontconfig1
+
+      - name: Run the test suite
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Build Linux AppImage + tar.gz (universal x86_64)
+        run: bash installer/build-linux.sh
+
+      - name: Smoke-test the Linux builds
+        run: |
+          tar -tzf dist/ShM-Control-linux-x86_64.tar.gz
+           \
+            dist/ShM-Control-linux-x86_64/shm-control --version
+           \
+            ./dist/ShM-Control-x86_64.AppImage --appimage-extract-and-run --version
+          # GUI launch smoke (offscreen): staying up until timeout = success.
+          set +e
+          QT_QPA_PLATFORM=offscreen timeout 20 dist/ShMControl
+          code=$?
+          set -e
+          if [ "$code" != "124" ]; then echo "GUI exited early: $code"; exit 1; fi
+
+      - name: Upload Linux tarball as a workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ShM-Control-linux-x86_64
+          path: |
+            dist/ShM-Control-x86_64.AppImage
+            dist/ShM-Control-linux-x86_64.tar.gz
+          if-no-files-found: error
+
+      - name: Publish the GitHub Release asset (tag builds only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tag="${{ github.ref_name }}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" "dist/ShM-Control-x86_64.AppImage" "dist/ShM-Control-linux-x86_64.tar.gz" --clobber
+          else
+            gh release create "$tag" "dist/ShM-Control-x86_64.AppImage" "dist/ShM-Control-linux-x86_64.tar.gz" \
+              --title "Sh.M Control $tag" \
+              --notes-file ".github/release-notes.md"
+          fi
+
+  build-macos:
+    runs-on: macos-latest
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run the test suite
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Build macOS app zip (unsigned)
+        run: bash installer/build-macos.sh
+
+      - name: Smoke-test the macOS app binary
+        run: |
+          unzip -l dist/ShM-Control-macos.zip | head -n 20
+           \
+            "dist/ShM-Control.app/Contents/MacOS/ShMControl" --version
+
+      - name: Upload macOS zip as a workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ShM-Control-macos
+          path: dist/ShM-Control-macos.zip
+          if-no-files-found: error
+
+      - name: Publish the GitHub Release asset (tag builds only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tag="${{ github.ref_name }}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" "dist/ShM-Control-macos.zip" --clobber
+          else
+            gh release create "$tag" "dist/ShM-Control-macos.zip" \
+              --title "Sh.M Control $tag" \
+              --notes-file ".github/release-notes.md"
+          fi
