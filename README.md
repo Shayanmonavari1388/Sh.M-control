@@ -14,7 +14,7 @@
 
 <div dir="rtl" align="right">
 
-**Sh.M Control** ابزار ویندوزی مدیریت سیستم، بازی و شبکه است؛ ساخته‌شده با Python و PySide6 توسط **شایان منوری (Shayan Monavari)** از **Sh.M Labs**. وضعیت سیستم و منابع سخت‌افزاری، اتصال و DNS، بخش‌های مخصوص بازی و لانچرها و هشدارها و رویدادها را در یک رابط دسکتاپ کنار هم می‌گذارد و داده و تنظیمات را محلی نگه می‌دارد.
+**Sh.M Control** ابزار ویندوزی مدیریت سیستم، بازی و شبکه است؛ ساخته‌شده با Python و PySide6 توسط **شایان منوری (Shayan Monavari)** از **Sh.M**. وضعیت سیستم و منابع سخت‌افزاری، اتصال و DNS، بخش‌های مخصوص بازی و لانچرها و هشدارها و رویدادها را در یک رابط دسکتاپ کنار هم می‌گذارد و داده و تنظیمات را محلی نگه می‌دارد.
 
 </div>
 
@@ -172,7 +172,7 @@ Data stays on your machine. Only use network features on connections and systems
 
 - [CHANGELOG.md](CHANGELOG.md) · [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [LICENSE](LICENSE)
 - CI: [Actions](https://github.com/Shayanmonavari1388/Sh.M-control/actions)
-- Author: **Shayan Monavari — Sh.M Labs** · [shayanmonavari.ir](https://shayanmonavari.ir)
+- Author: **Shayan Monavari — Sh.M** · [shayanmonavari.ir](https://shayanmonavari.ir)
 
 ## License
 
