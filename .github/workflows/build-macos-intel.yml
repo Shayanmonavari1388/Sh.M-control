@@ -1,0 +1,33 @@
+name: Build macOS (Intel) for release
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to build and upload to
+        required: true
+        default: v1.2.1
+permissions:
+  contents: write
+jobs:
+  build-macos-intel:
+    runs-on: macos-15-intel
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build .app bundle
+        run: bash installer/build-macos.sh
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ShM-Control-macos
+          path: ShM-Control-macos.zip
+          if-no-files-found: error
+      - name: Publish to release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release upload "${{ inputs.tag }}" ShM-Control-macos.zip --clobber
