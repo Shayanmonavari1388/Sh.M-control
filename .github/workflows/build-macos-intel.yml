@@ -25,9 +25,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ShM-Control-macos
-          path: ShM-Control-macos.zip
+          path: dist/ShM-Control-macos.zip
           if-no-files-found: error
       - name: Publish to release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh release upload "${{ inputs.tag }}" ShM-Control-macos.zip --clobber
+        run: gh release upload "${{ inputs.tag }}" dist/ShM-Control-macos.zip --clobber
