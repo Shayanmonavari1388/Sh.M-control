@@ -167,20 +167,37 @@ def main() -> int:
     except Exception:
         pass
 
+    # Windows taskbar identity: without an explicit AppUserModelID the
+    # shell groups the window under the generic Python/Qt host and shows
+    # a default icon instead of the app icon.
+    if sys.platform == "win32":
+        try:
+            import ctypes
+
+            ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID(
+                "ShM.Control"
+            )
+        except Exception:
+            pass
+
     QApplication.setHighDpiScaleFactorRoundingPolicy(
         Qt.HighDpiScaleFactorRoundingPolicy.PassThrough
     )
 
     app = QApplication(sys.argv)
 
-    # App icon (window + taskbar)
+    # App icon (window + taskbar). Prefer the PNG: Qt builds without the
+    # ICO image plugin silently load a null icon from .ico files.
     try:
         from PySide6.QtGui import QIcon
-        ico = ROOT / "resources" / "icons" / "app_icon.ico"
-        if not ico.exists():
-            ico = ROOT / "resources" / "icons" / "app_icon_256.png"
-        if ico.exists():
-            app.setWindowIcon(QIcon(str(ico)))
+
+        for name in ("app_icon_256.png", "app_icon.ico"):
+            ico = ROOT / "resources" / "icons" / name
+            if ico.exists():
+                icon = QIcon(str(ico))
+                if not icon.isNull():
+                    app.setWindowIcon(icon)
+                    break
     except Exception:
         pass
     app.setApplicationName(__app_name__)

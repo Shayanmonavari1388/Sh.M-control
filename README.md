@@ -10,7 +10,7 @@
 
 | Latest release | Platform | Stack | License |
 | --- | --- | --- | --- |
-| v1.2.0 | Windows | Python 3.12+ · PySide6 | MIT |
+| v1.2.1 | Windows | Python 3.12+ · PySide6 | MIT |
 
 </div>
 
@@ -57,7 +57,7 @@
 
 | Option | Link |
 | --- | --- |
-| Ready-to-use Windows build (recommended) | [Latest release v1.2.0](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) — `ShM-Control-Setup.exe` |
+| Ready-to-use Windows build (recommended) | [Latest release v1.2.1](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) — `ShM-Control-Setup.exe` |
 | Linux x86_64 (all distros) | `ShM-Control-x86_64.AppImage` (preferred) or `ShM-Control-linux-x86_64.tar.gz` on the same release |
 | macOS (unsigned) | `ShM-Control-macos.zip` on the same release — first launch: right-click → Open → Open |
 | All versions | [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases) |
@@ -69,7 +69,7 @@
 
 | گزینه | لینک |
 | --- | --- |
-| نسخه آماده ویندوز (پیشنهادی) | [آخرین Release نسخه v1.2.0](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
+| نسخه آماده ویندوز (پیشنهادی) | [آخرین Release نسخه v1.2.1](https://github.com/Shayanmonavari1388/Sh.M-control/releases/latest) |
 | همه نسخه‌ها | [Releases](https://github.com/Shayanmonavari1388/Sh.M-control/releases) |
 | ZIP کد منبع | [main.zip](https://github.com/Shayanmonavari1388/Sh.M-control/archive/refs/heads/main.zip) |
 

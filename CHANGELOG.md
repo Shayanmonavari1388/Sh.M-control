@@ -4,6 +4,13 @@ All notable changes to Sh.M Control are documented here.
 
 ## Unreleased
 
+## v1.2.1
+
+- Fixed the Windows taskbar/shortcut icon: the app now sets its own
+  AppUserModelID (`ShM.Control`), installer shortcuts carry the same ID,
+  and the window icon loads from the bundled PNG so it no longer falls
+  back to the generic host icon.
+
 ## v1.2.0
 
 - Windows installer (Inno Setup) with FA/EN license-accept and welcome/info

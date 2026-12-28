@@ -17,7 +17,7 @@
 ; system/network features that need them.
 
 #define MyAppName "Sh.M Control"
-#define MyAppVersion "1.2.0"
+#define MyAppVersion "1.2.1"
 #define MyAppPublisher "Shayan Monavari (Sh.M)"
 #define MyAppURL "https://shm.shayanmonavari.ir"
 #define MyAppSiteURL "https://shayanmonavari.ir"
@@ -74,9 +74,9 @@ Source: "LICENSE-FA-EN.txt"; DestDir: "{app}"; Flags: ignoreversion
 Source: "INFO-FA-EN.txt"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
-Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; WorkingDir: "{app}"; IconFilename: "{app}\{#MyAppExeName}"
+Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; WorkingDir: "{app}"; IconFilename: "{app}\{#MyAppExeName}"; AppUserModelID: "ShM.Control"
 Name: "{group}\{cm:UninstallProgram,{#MyAppName}}"; Filename: "{uninstallexe}"
-Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; WorkingDir: "{app}"; IconFilename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
+Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; WorkingDir: "{app}"; IconFilename: "{app}\{#MyAppExeName}"; AppUserModelID: "ShM.Control"; Tasks: desktopicon
 Name: "{group}\Sh.M Website"; Filename: "{#MyAppURL}"
 Name: "{group}\Shayan Monavari"; Filename: "{#MyAppSiteURL}"
 
